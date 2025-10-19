@@ -1,0 +1,53 @@
+.login-page {
+  width: 300px;
+  background-color: #f4f4f4 ;
+  margin: 100px auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  animation: tiltil 4s ease-in-out infinite;
+}
+.login-page div {
+ margin-bottom: 15px;
+}
+
+
+.text {
+  color: crimson;
+  font-size: 15px;
+  font-family: cursive;
+}
+.username, .email, .password, .submit {
+  width: 200px;
+  padding: 5px;
+  color: crimson;
+  border: 3px solid #ccc;
+  border-radius: 10px;
+  font-size: 10px;
+  font-family: 'Segoe UI', sans-serif;
+  box-sizing: border-box;
+  text-transform: capitalize;
+}
+
+
+.submit {
+  border: none;
+  background-color: #007bff;
+  cursor: pointer;
+  transition: .2s;
+}
+.submit:hover {
+  background: #0056b3;
+}
+
+@keyframes tiltil {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
